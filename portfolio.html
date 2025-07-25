@@ -1,0 +1,217 @@
+<html>
+<head>
+<style>
+
+
+@import url('http://font.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap')
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Poopins',sans-serif;
+}
+body{
+    background-image: url();
+    color: #240251;
+}
+.header {
+    position: fixed;
+    color: yellowgreen;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background-color:transparent;
+    display:flex ;
+    justify-content: space-between;
+    align-items: center;
+    z-index:100% ;
+
+}
+.logo{
+    font-size: 25px;
+    color: #ededed;
+    text-decoration: none;
+    font-weight: 600;
+}
+.navbar{
+    font-size: 18px;
+    color: #ededed;
+    text-decoration: none;
+    margin-left: 35px;
+    transform: 3s;
+}
+.navber a :hover {
+    color: #00abfc;
+
+}
+.home{
+    height: 100vh;
+    background: url("C:\Users\user\Desktop\dhanamaiah.jpg")no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+.home-contact{
+    
+    max-width:600px ;
+}
+
+.home-contact h1 {
+font-size: 56px;
+font-weight: 700;
+line-height: 1.2;
+
+}
+.home-contact h3{
+   font-size: 32px;
+   font-weight: 700;
+   color: #00abfe; 
+}
+.home-contact p{
+    font-size: 16px;
+    margin: 20px 0 40px;
+}
+.home-contact .btn-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 345px;
+    height: 50px;
+    
+
+}
+.btn-box a {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 100%;
+    background-color: #00abf0;
+    border:2px solid #00abf0;
+    border-radius:8px ;
+    font-size: 19px;
+    color: #040b0f;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+    z-index: 1;
+    overflow: hidden;
+    transition: .5s;
+}
+.btn-box a:nth-child(2){
+    background: transparent;
+    color: #00abf0;
+}
+
+    .btn-box a:nth-child(2):hover{
+       color: #040b0f;
+    }
+
+.btn-box a:nth-child(2)::before{
+    background: #00abf0;
+
+}
+ .btn-box a::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: #081b29;
+    z-index: -1;
+    transition: .5s;
+ }
+ .btn-box a:hover:before{
+    width: 100%;
+
+ }
+ .btn-box a:hover{
+    color: #00abf0;
+ }
+
+ .home-sci{
+    position: absolute;
+    bottom: 40px;
+    width: 170px;
+    display: flex;
+    justify-content:space-between ;
+
+ }
+
+ .home-sci a {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid #00abf0;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #00abf0;
+    text-decoration: none;
+    z-index: 1;
+    overflow: hidden;
+
+
+ }
+ .home-sci a::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: #00abf0;
+    z-index: -1;
+    transition: .5s;
+    overflow: hidden;
+ }
+ .home-sci a:hover{
+    color:#00abf0;
+
+ }
+.home-sci a:hover::before {
+     width: 100%;
+
+}
+</style>
+<body>
+    <header class="header">
+    <a href="#" class="logo">DHANU</a>
+
+        <nav class="navbar"></nav>
+        <a href="#" class="active">Home</a>
+        <a href="#">About</a>
+        <a href="#">Protfolio</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </header>
+    <section class="home">
+        <div class="home-contact">
+            <h1> Hi,i'm Dhanamaiah</h1>
+            <h3>Frontend Developer</h3>
+            <p> Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nisi similique autem error explicabo, aliquid facere? Recusandae, rem maxime pariatur ex, quia provident laudantium magnam harum nisi, esse eum sunt praesentium.</p>
+            <div class="btn-box">
+                <a href="#">Hire Me</a>
+                <a href="#">Lets'talk</a>
+            </div>
+        </div>
+
+        <div class="home-sci">
+            <a href="#"><i class='bx  bxl-facebook'  ></i>  </a>
+            <a href="#"><i class='bx  bxl-twitter'  ></i>  </a>
+            <a href="#"><i class='bx  bxl-linkedin'href="linkedin.com/in/barigela-dhanamaiah-b7769a2a0"  ></i>  </a>
+        
+        </div>
+    </section>
+    
+</body>
+</html>
