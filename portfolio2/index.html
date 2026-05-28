@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Portfolio</title>
+
+  <!-- Google Fonts & Boxicons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body, html {
+      height: 100%;
+      background-image: url();
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .header {
+      position: fixed;
+      width: 100%;
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 25px;
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .navbar a {
+      color: #ccc;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+
+    .navbar a:hover,
+    .navbar a.active {
+      color: white;
+    }
+
+    .home {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 0 10%;
+      background: url("https://images.unsplash.com/photo-1537432376769-00a94e4e37b6?auto=format&fit=crop&w=1950&q=80") no-repeat center center/cover;
+      position: relative;
+    }
+
+    .home::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      z-index: 0;
+    }
+
+    .home-contact {
+      position: relative;
+      z-index: 1;
+      max-width: 600px;
+    }
+
+    .home-contact h1 {
+      font-size: 56px;
+      font-weight: 700;
+    }
+
+    .home-contact h3 {
+      font-size: 32px;
+      color: #ccc;
+    }
+
+    .home-contact p {
+      font-size: 16px;
+      color: #aaa;
+      margin: 20px 0 40px;
+    }
+
+    .btn-box {
+      display: flex;
+      gap: 20px;
+    }
+
+    .btn-box button {
+      padding: 12px 25px;
+      font-size: 16px;
+      font-weight: 500;
+      color: white;
+      background: transparent;
+      border: 2px solid white;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.4s, color 0.4s;
+    }
+
+    .btn-box button:hover {
+      background: white;
+      color: black;
+    }
+
+    .home-sci {
+      position: absolute;
+      bottom: 40px;
+      left: 10%;
+      z-index: 1;
+      display: flex;
+      gap: 15px;
+    }
+
+    .home-sci a {
+      color: white;
+      border: 2px solid white;
+      border-radius: 50%;
+      padding: 10px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    .home-sci a:hover {
+      background: white;
+      color: black;
+    }
+
+    /* ✅ Added profile image (right middle) */
+    .profile-photo-right {
+      position: absolute;
+      top: 50%;
+      right: 30px;
+      left: 50px;
+      transform: translateY(-50%);
+      width: 20vh;
+      height: 20vh;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid white;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+      z-index: 2;
+    }
+
+    .profile-photo-right img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">DHANU</a>
+    <nav class="navbar">
+      <a href="#" class="active">Home</a>
+      <a href="#">About</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="home">
+    <div class="home-contact">
+      <h1>Hi, I'm Dhanamaiah</h1>
+      <h3>Frontend Developer</h3>
+      <p>I am a student exploring the world of web development. Welcome to my portfolio!</p>
+      <div class="btn-box">
+        <button>Hire Me</button>
+        <button>Let's Talk</button>
+      </div>
+    </div>
+
+    <div class="home-sci">
+      <a href="#"><i class='bx bxl-facebook'></i></a>
+      <a href="#"><i class='bx bxl-twitter'></i></a>
+      <a href="https://linkedin.com/in/barigela-dhanamaiah-b7769a2a0" target="_blank"><i class='bx bxl-linkedin'></i></a>
+    </div>
+
+    <!-- ✅ Your profile image -->
+    <div class="profile-photo-right">
+      <img src="profile.jpg" alt="My Photo">
+    </div>
+
+  </section>
+
+</body>
+</html>
